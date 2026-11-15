@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_deer/goods/page/goods_page.dart';
@@ -191,7 +189,8 @@ class _HomeState extends State<Home> with RestorationMixin{
             items: isDark ? _buildDarkBottomNavigationBarItem() : _buildBottomNavigationBarItem(),
             type: BottomNavigationBarType.fixed,
             currentIndex: provider.value,
-            elevation: Platform.isIOS ? 0.0 : 5.0,
+            /// web 上 dart:io 的 Platform 会抛 UnsupportedError，须用带 !isWeb 保护的 Device.isIOS
+            elevation: Device.isIOS ? 0.0 : 5.0,
             iconSize: 21.0,
             selectedFontSize: Dimens.font_sp10,
             unselectedFontSize: Dimens.font_sp10,
