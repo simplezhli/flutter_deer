@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_deer/login/widgets/my_text_field.dart';
 import 'package:flutter_deer/res/resources.dart';
 import 'package:flutter_deer/util/change_notifier_manage.dart';
-import 'package:flutter_deer/util/other_utils.dart';
 import 'package:flutter_deer/util/toast_utils.dart';
 import 'package:flutter_deer/widgets/my_app_bar.dart';
 import 'package:flutter_deer/widgets/my_button.dart';
@@ -73,7 +72,7 @@ class _RegisterPageState extends State<RegisterPage> with ChangeNotifierMixin<Re
           title: DeerLocalizations.of(context)!.register,
         ),
         body: MyScrollView(
-          keyboardConfig: Utils.getKeyboardActionsConfig(context, <FocusNode>[_nodeText1, _nodeText2, _nodeText3]),
+          keyboardActions: true,
           crossAxisAlignment: CrossAxisAlignment.center,
           padding: const EdgeInsets.only(left: 16.0, right: 16.0, top: 20.0),
           children: _buildBody(),

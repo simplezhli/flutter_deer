@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_deer/res/resources.dart';
 import 'package:flutter_deer/util/input_formatter/number_text_input_formatter.dart';
+import 'package:keyboard_actions/keyboard_actions.dart';
 
 /// 封装输入框
 class TextFieldItem extends StatelessWidget {
@@ -48,7 +49,7 @@ class TextFieldItem extends StatelessWidget {
       ],
     );
     
-    return Container(
+    Widget result = Container(
       height: 50.0,
       margin: const EdgeInsets.only(left: 16.0),
       width: double.infinity,
@@ -59,6 +60,13 @@ class TextFieldItem extends StatelessWidget {
       ),
       child: child,
     );
+
+    /// keyboard_actions 5.0：iOS 键盘工具条改为 KeyboardField 包裹输入框
+    /// （无 KeyboardActions 祖先时为 no-op，不影响其他平台与页面）
+    if (focusNode != null) {
+      result = KeyboardField(focusNode: focusNode, child: result);
+    }
+    return result;
   }
 
   List<TextInputFormatter>? _getInputFormatters() {

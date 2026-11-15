@@ -4,9 +4,9 @@
 
 ## English | [中文](README.md)
 
-This project is an exercise in learning Flutter for personal growth and development.
+This project is a personal exercise for learning Flutter.
 
-To achieve specific design outcomes and meet the demands of daily development, one may employ the methods of configuring, modifying, combining pre-existing components, and customizing.
+Design effects are achieved by configuring, modifying, and combining built-in widgets, as well as creating custom ones, to meet the needs of daily development.
 
 The design plans for this project can be found in the "design" directory. You may utilize these plans to practice with a specific goal in mind. Any implementation is solely based on personal comprehension and learning. Should there be any superior implementation strategies, I welcome the opportunity for discussion.
 
@@ -25,7 +25,7 @@ Some of the page effects are as follows:
 
 **If you find this project satisfactory, kindly show your support by giving it a Star or Fork. Rest assured, this project is being continuously maintained and any issues can be brought to our attention by submitting an Issue.**
 
-## Realizing the content.
+## Features
 
 * MVP pattern
 * State management using `provider` (version 6.x)
@@ -54,29 +54,29 @@ Some of the page effects are as follows:
 * More demos (ripple animation, scratch card, lottie)
 * More detailed optimizations
 
-You may download and experience it specifically by accessing the following links:
+You can download and try it via the links below:
 
-For the Android version, kindly click on the link provided: [Download here](https://www.pgyer.com/oEm8me), and enter the password: `111111`.
+For the Android version: [Download here](https://github.com/simplezhli/flutter_deer/releases).
 
 As for iOS, you will need to download and run the code on your own.
 
 For web experience, please visit: https://simplezhli.github.io/flutter_deer/
 
-## The project's operational environment.
+## Project Environment
 
 [![flutter_deer driver](https://github.com/simplezhli/flutter_deer/actions/workflows/flutter-drive.yml/badge.svg?branch=master)](https://github.com/simplezhli/flutter_deer/actions/workflows/flutter-drive.yml)
 
-    1. Flutter version 3.47.4
+    1. Flutter version 3.50.0
 
-    2. Dart version 3.13.0
+    2. Dart version 3.14.0
 
-## Precautions to be taken.
+## Notes
 
 - In debug mode, there may be some lagging, which is considered a normal occurrence. A satisfactory experience requires the creation of a release package. To create a release version for iOS, execute the command `flutter build ios`. For Android, execute the command `flutter build apk`.
 
 - If there are any issues with the project's execution, please refer to the [iOS issue summary](./docs/iOS问题汇总.md) and [Android issue summary](./docs/Android问题汇总.md) for possible solutions.
 
-- Due to certain plugin limitations, this project is only available for preview on Windows and macOS. Those interested may run and experience it themselves.
+- Due to certain plugin limitations, this project is only available for preview on Windows and macOS (mainly regarding native features; the UI is mostly fine). Those interested may run and experience it themselves.
         
 - To view the functionality demonstration, execute the integration test command `flutter drive --target=test_driver/driver.dart`.
 
@@ -84,9 +84,9 @@ For web experience, please visit: https://simplezhli.github.io/flutter_deer/
 
 - This project uses the [FlutterJsonBeanFactory](https://github.com/zhangruiyu/FlutterJsonBeanFactory) plugin to generate Beans.
 
-- Web performance may be slower due to large resource files such as js and deployment on Github.
+- Web access may be slower due to large resources (such as JS files) and hosting on GitHub.
 
-## Summary of Experience
+## Recommended Reading
 
 - [Flutter开发中的一些Tips(一)](https://weilu.blog.csdn.net/article/details/90546727)
 
@@ -120,7 +120,7 @@ For web experience, please visit: https://simplezhli.github.io/flutter_deer/
 
 - [【译】学习Flutter中新的Navigator和Router系统](https://weilu.blog.csdn.net/article/details/108902282)
     
-## Tripartite library used
+## Third-party libraries used
 
 | library                         | Functionality             |
 | -------------------------- | --------------- |

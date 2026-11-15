@@ -52,7 +52,7 @@ jobs:
       # https://github.com/marketplace/actions/flutter-action
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.4'
+          flutter-version: '3.50.0'
           channel: 'stable' # or: 'dev' or 'beta'
       - run: "flutter clean"
       - name: "Run Flutter Driver tests"
@@ -76,7 +76,7 @@ jobs:
           java-version: "17"
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.4'
+          flutter-version: '3.50.0'
           channel: 'stable' # or: 'dev' or 'beta'
       # Linux runner 上跑 x86_64 模拟器需要 KVM 硬件加速，先放开 /dev/kvm 权限
       # https://github.com/ReactiveCircus/android-emulator-runner#running-on-ubuntu-based-runners
@@ -108,7 +108,7 @@ jobs:
       # https://github.com/marketplace/actions/flutter-action
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.47.4'
+          flutter-version: '3.50.0'
           channel: 'stable'
       - run: "flutter pub get"
       - name: "Run Flutter Accessibility Tests"

@@ -6,7 +6,6 @@ import 'package:flutter_deer/shop/models/poi_search.dart';
 import 'package:flutter_deer/shop/shop_router.dart';
 import 'package:flutter_deer/store/store_router.dart';
 import 'package:flutter_deer/util/other_utils.dart';
-import 'package:flutter_deer/util/theme_utils.dart';
 import 'package:flutter_deer/widgets/my_app_bar.dart';
 import 'package:flutter_deer/widgets/my_button.dart';
 import 'package:flutter_deer/widgets/my_scroll_view.dart';
@@ -14,7 +13,6 @@ import 'package:flutter_deer/widgets/selected_image.dart';
 import 'package:flutter_deer/widgets/selected_item.dart';
 import 'package:flutter_deer/widgets/text_field_item.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:keyboard_actions/keyboard_actions.dart';
 
 
 /// design/2店铺审核/index.html
@@ -36,37 +34,6 @@ class _StoreAuditPageState extends State<StoreAuditPage> {
   String _address = '陕西省 西安市 雁塔区 高新六路201号';
 
 
-  KeyboardActionsConfig _buildConfig(BuildContext context) {
-    return KeyboardActionsConfig(
-      keyboardActionsPlatform: KeyboardActionsPlatform.IOS,
-      keyboardBarColor: ThemeUtils.getKeyboardActionsColor(context),
-      actions: [
-        KeyboardActionsItem(
-          focusNode: _nodeText1,
-          displayDoneButton: false,
-        ),
-        KeyboardActionsItem(
-          focusNode: _nodeText2,
-          displayDoneButton: false,
-        ),
-        KeyboardActionsItem(
-          focusNode: _nodeText3,
-          toolbarButtons: [
-            (node) {
-              return GestureDetector(
-                onTap: () => node.unfocus(),
-                child: Padding(
-                  padding: const EdgeInsets.only(right: 16.0),
-                  child: Text(Utils.getCurrLocale() == 'zh' ? '关闭' : 'Close'),
-                ),
-              );
-            },
-          ],
-        ),
-      ],
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -75,7 +42,7 @@ class _StoreAuditPageState extends State<StoreAuditPage> {
       ),
       body: MyScrollView(
         padding: const EdgeInsets.symmetric(vertical: 16.0),
-        keyboardConfig: _buildConfig(context),
+        keyboardActions: true,
         tapOutsideToDismiss: true,
         bottomButton: Padding(
           padding: const EdgeInsets.only(left: 16.0, right: 16.0, bottom: 8.0),

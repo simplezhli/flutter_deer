@@ -3,7 +3,6 @@ import 'package:flutter_deer/login/widgets/my_text_field.dart';
 import 'package:flutter_deer/res/resources.dart';
 import 'package:flutter_deer/routers/fluro_navigator.dart';
 import 'package:flutter_deer/util/change_notifier_manage.dart';
-import 'package:flutter_deer/util/other_utils.dart';
 import 'package:flutter_deer/util/toast_utils.dart';
 import 'package:flutter_deer/widgets/my_app_bar.dart';
 import 'package:flutter_deer/widgets/my_button.dart';
@@ -67,7 +66,7 @@ class _UpdatePasswordPageState extends State<UpdatePasswordPage> with ChangeNoti
         title: '修改密码',
       ),
       body: MyScrollView(
-        keyboardConfig: Utils.getKeyboardActionsConfig(context, <FocusNode>[_nodeText1, _nodeText2]),
+        keyboardActions: true,
         crossAxisAlignment: CrossAxisAlignment.center,
         padding: const EdgeInsets.only(left: 16.0, right: 16.0, top: 20.0),
         children: <Widget>[

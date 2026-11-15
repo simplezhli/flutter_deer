@@ -6,6 +6,7 @@ import 'package:flutter_deer/res/resources.dart';
 import 'package:flutter_deer/util/device_utils.dart';
 import 'package:flutter_deer/widgets/load_image.dart';
 import 'package:flutter_deer/widgets/my_button.dart';
+import 'package:keyboard_actions/keyboard_actions.dart';
 
 import '../../l10n/deer_localizations.dart';
 
@@ -197,7 +198,7 @@ class _MyTextFieldState extends State<MyTextField> {
       );
     }
 
-    return Stack(
+    Widget result = Stack(
       alignment: Alignment.centerRight,
       children: <Widget>[
         textField,
@@ -218,5 +219,12 @@ class _MyTextFieldState extends State<MyTextField> {
         )
       ],
     );
+
+    /// keyboard_actions 5.0：iOS 键盘工具条改为 KeyboardField 包裹输入框
+    /// （无 KeyboardActions 祖先时为 no-op，不影响其他平台与页面）
+    if (widget.focusNode != null) {
+      result = KeyboardField(focusNode: widget.focusNode, child: result);
+    }
+    return result;
   }
 }

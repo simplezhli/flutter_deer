@@ -88,7 +88,7 @@ class _LoginPageState extends State<LoginPage> with ChangeNotifierMixin<LoginPag
         },
       ),
       body: MyScrollView(
-        keyboardConfig: Utils.getKeyboardActionsConfig(context, <FocusNode>[_nodeText1, _nodeText2]),
+        keyboardActions: true,
         padding: const EdgeInsets.only(left: 16.0, right: 16.0, top: 20.0),
         children: _buildBody,
       ),
